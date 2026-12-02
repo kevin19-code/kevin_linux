@@ -1,5 +1,10 @@
 #! /bin/bash
 
+
+read -p "Introduja el nombre del usuario al usuario sin privilegios \n" usuario
+
+echo $usuario
+
 echo "quieres agregar una red wifi ? (y/n)"
 read respuestaWIFI
 if [ $respuestaWIFI == "y" ]; then
@@ -61,7 +66,6 @@ echo "A continuacion se configurara el firewall  \n\n"
 ufw enable
 
 ufw default deny incoming
-ufw default deny outgoing
 
 ufw allow http
 
@@ -136,7 +140,7 @@ mkswap /swapfile
 
 swapon /swapfile
 
-echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
+echo '/swapfile none swap sw 0 0' | tee -a /etc/fstab
 
 
 echo "----------------------------------------------------------------"
