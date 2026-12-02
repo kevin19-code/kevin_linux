@@ -1,0 +1,1 @@
+yt-dlp --extractor-args "youtube:player_client=android,web" -f "bestvideo*+bestaudio/best" "https://www.youtube.com/watch?v=CuGc_3POkuI"
