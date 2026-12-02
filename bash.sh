@@ -1,7 +1,7 @@
 #! /bin/bash
 
 
-read -p "Introduja el nombre del usuario al usuario sin privilegios \n" usuario
+read -p "Introduja el nombre del usuario al usuario sin privilegios \n " usuario
 
 echo $usuario
 
